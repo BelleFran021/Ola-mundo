@@ -3,4 +3,4 @@ Primeiro repositório do curso Git e Github
 
 Repositório criado durante uma aula ao vivo!
 
-Alterando direto no site! IMPESSIONANTE!
+Alterando direto no site! IMPRESSIONANTE!
